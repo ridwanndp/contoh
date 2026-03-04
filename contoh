@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Usaha</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #111827;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        section {
+            padding: 40px;
+            background-color: white;
+            margin: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .produk-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .produk {
+            background-color: #f9fafb;
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .produk img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        footer {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>PT. MAJU SEJAHTERA</h1>
+    <p>Solusi Produk Berkualitas untuk Anda</p>
+</header>
+
+<nav>
+    <a href="#profile">Profile</a>
+    <a href="#visi-misi">Visi & Misi</a>
+    <a href="#tujuan">Tujuan</a>
+    <a href="#produk">Produk</a>
+</nav>
+
+<section id="profile">
+    <h2>Profile Perusahaan</h2>
+    <p>
+        PT. Maju Sejahtera adalah perusahaan yang bergerak di bidang perdagangan
+        dan distribusi produk berkualitas tinggi. Berdiri sejak tahun 2020,
+        kami berkomitmen memberikan pelayanan terbaik kepada pelanggan.
+    </p>
+</section>
+
+<section id="visi-misi">
+    <h2>Visi & Misi</h2>
+    <h3>Visi</h3>
+    <p>Menjadi perusahaan terpercaya dan terdepan dalam menyediakan produk berkualitas.</p>
+
+    <h3>Misi</h3>
+    <ul>
+        <li>Menyediakan produk berkualitas tinggi.</li>
+        <li>Memberikan pelayanan terbaik kepada pelanggan.</li>
+        <li>Meningkatkan inovasi dan profesionalisme.</li>
+    </ul>
+</section>
+
+<section id="tujuan">
+    <h2>Tujuan</h2>
+    <ul>
+        <li>Meningkatkan kepuasan pelanggan.</li>
+        <li>Membangun relasi bisnis jangka panjang.</li>
+        <li>Mengembangkan usaha secara berkelanjutan.</li>
+    </ul>
+</section>
+
+<section id="produk">
+    <h2>Produk Kami</h2>
+    <div class="produk-container">
+        
+        <div class="produk">
+            <img src="https://via.placeholder.com/250" alt="Produk 1">
+            <h3>Produk A</h3>
+            <p>Deskripsi singkat produk A.</p>
+            <button onclick="lihatDetail('Produk A adalah produk unggulan dengan kualitas terbaik.')">
+                Lihat Detail
+            </button>
+        </div>
+
+        <div class="produk">
+            <img src="https://via.placeholder.com/250" alt="Produk 2">
+            <h3>Produk B</h3>
+            <p>Deskripsi singkat produk B.</p>
+            <button onclick="lihatDetail('Produk B memiliki fitur modern dan harga terjangkau.')">
+                Lihat Detail
+            </button>
+        </div>
+
+        <div class="produk">
+            <img src="https://via.placeholder.com/250" alt="Produk 3">
+            <h3>Produk C</h3>
+            <p>Deskripsi singkat produk C.</p>
+            <button onclick="lihatDetail('Produk C cocok untuk kebutuhan bisnis Anda.')">
+                Lihat Detail
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 PT. Maju Sejahtera | All Rights Reserved</p>
+</footer>
+
+<script>
+    function lihatDetail(pesan) {
+        alert(pesan);
+    }
+</script>
+
+</body>
+</html>
